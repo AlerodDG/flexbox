@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: blanchedalmond;
+}
+
+.caja {
+    border: 1px solid black;
+    /* a definir el borde de caja */
+    background-color: lightblue;
+    /* a definir el color de fondo de la caja */
+    color: black;
+    /*se refire el color de la letra*/
+    font-family: Arial, sans-serif;
+    /* a definir la fuente de la letra */
+    font-size: bold;
+    /* a definir el tamaño de la letra */
+    width: 100px;
+    /* a definir el ancho de la caja */
+    height: 100px;
+    /* a definir el alto de la caja */
+    line-height: 100px;
+    /* a definir la altura de la línea de texto */
+    text-align: center;
+    /* a definir la alineación del texto */
+    margin: 10px;
+    /* a definir el margen de la caja */
+    border-radius: 10px;
+    /* a definir el radio de los bordes de la caja */
+
+}
